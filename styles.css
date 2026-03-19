@@ -1,0 +1,61 @@
+/* ── Shorts ────────────────────────────────────────── */
+/* Shorts shelf on homepage */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer,
+ytd-shorts,
+ytd-rich-grid-slim-media,
+ytd-reel-item-renderer { display: none !important; }
+
+/* Shorts nav link in sidebar */
+ytd-guide-entry-renderer a[title="Shorts"],
+ytd-mini-guide-entry-renderer a[title="Shorts"] {
+  display: none !important;
+}
+
+/* Shorts tab in search results / channel pages */
+yt-tab-shape[tab-title="Shorts"],
+tp-yt-paper-tab:has(yt-formatted-string[title="Shorts"]) {
+  display: none !important;
+}
+
+/* Shorts chips in filters */
+yt-chip-cloud-chip-renderer[chip-style="STYLE_HOME_FILTER"]:has(yt-formatted-string[title*="Short"]) {
+  display: none !important;
+}
+
+/* ── Homepage clutter ──────────────────────────────── */
+
+/* "Explore" / trending / news shelves */
+ytd-rich-shelf-renderer:not([is-shorts]) .ytd-rich-shelf-renderer,
+ytd-editorial-home-renderer,
+ytd-statement-banner-renderer,
+ytd-ad-slot-renderer,
+.ytd-ad-slot-renderer { display: none !important; }
+
+/* ── Sidebar (watch page) ──────────────────────────── */
+
+/* Hide the autoplay / recommended queue by default (toggled via popup) */
+body.yt-minimal #secondary { display: none !important; }
+
+/* ── End screen elements ───────────────────────────── */
+body.yt-minimal .ytp-ce-element { display: none !important; }
+
+/* ── Notification bell badge ───────────────────────── */
+body.yt-minimal #notification-count { display: none !important; }
+
+/* ── Merch / join / super chat shelves ─────────────── */
+ytd-merch-shelf-renderer,
+ytd-sponsorships-offer-renderer { display: none !important; }
+
+/* ── Chips / category filter bar (optional, toggled) ── */
+body.yt-hide-chips #chips-wrapper,
+body.yt-hide-chips ytd-feed-filter-chip-bar-renderer {
+  display: none !important;
+}
+
+/* ── General cleanliness ───────────────────────────── */
+/* Remove the persistent masthead gradient */
+body.yt-minimal #masthead-container {
+  background: #0f0f0f !important;
+  box-shadow: none !important;
+}
